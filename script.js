@@ -33,13 +33,9 @@ jam.innerHTML = `${hour}:${minutes}`
 // ISI PESAN
 // ================================
 
-const pengirim = "Baby"
+const pengirim = "Dede ndut"
 
-const pesan = `hi mortous petterson, happy 5th monthsary! i'm really happy that i get to spend these months with you. thank you for being here, for loving me, and for making even the little things feel special. i know we're not always going to have good days, but i hope we can always figure things out together and never get tired of choosing each other.
-
-masih banyak hal yanh bakal kita jalanin bareng, dede masih mau bikin lebih banyak kenangan, happy sedih bareng sama kamu, ngobrol sampai larut, dengerin cerita kamu, di temenin terus di semua kegiatan dan juga ngelakuin banyak hal kecil lainnya sama kamu. dede gaa tau ke depannya akan seperti apa, tapi satu hal yang dede tau, i still want you to be part of every story and everything that comes my way. 
-
-i love you so much, cito! happy 5 months to us <3`
+const pesan = `hi, jericho sayang. happy 3rd menssive my love, 3 months with you, and i'm still grateful that our paths crossed. thank you for every little thing you do, for your patience, your affection, and for making my ordinary days feel a little more special. aku tahu hubungan kita nggak selalu berjalan mulus. ada kalanya kita sibuk, dan mungkin ada beberapa hal yang belum sepenuhnya kita pahami satu sama lain. but i hope we never get tired of figuring things out together, and i hope we get to share many more months together. i love you, sayang. aku mau jadi seseorang yang bisa kamu datangi ketika dunia terasa melelahkan, sama seperti bagaimana aku selalu senang punya kamu di hari-hari aku. i'm lucky to have you. i love you always, sayang.`
 
 
 if (pengirim) {
