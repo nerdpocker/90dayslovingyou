@@ -1,3 +1,7 @@
+const _now = new Date()
+const day = _now.getDay() === 0 ? 7 : _now.getDay()
+const month = _now.getMonth()
+
 const dayID = () => {
   if (day == 1) {
     return 'Senin'
